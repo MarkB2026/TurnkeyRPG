@@ -16,8 +16,11 @@
 </style><style id="hero-gallery-height">
 .hero-ai-gallery a .feature-description{display:block;padding:0 12px 14px;color:#c4cbd5;font-size:14px;line-height:1.55;text-align:left;font-weight:normal}
 @media(min-width:761px){
-.hero-copy{display:flex;flex-direction:column}
-.hero-ai-gallery{max-width:none;grid-template-columns:repeat(3,minmax(0,1fr))}
+.hero{align-items:stretch}
+.hero-brand-column{align-self:start}
+.hero-copy{display:flex;flex-direction:column;align-self:stretch}
+.hero-ai-gallery{max-width:none;grid-template-columns:repeat(3,minmax(0,1fr));flex:1;align-items:stretch}
+.hero-ai-gallery a .feature-description{flex:1;font-size:15px;line-height:1.65;padding:4px 12px 16px}
 .hero-ai-banner{max-width:none}
 .hero-ai-gallery a{display:flex;flex-direction:column}
 .hero-ai-gallery a img{width:100%;aspect-ratio:16/9;height:auto!important;object-fit:contain;flex:none}
